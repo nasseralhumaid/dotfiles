@@ -8,6 +8,12 @@ export PATH="$PATH:/home/nasser/.cargo/bin"
 
 #cat ~/.cache/iris/sequences
 
+vupgensum() {
+	local vup_dir="/home/nasser/vup/vup"
+	sed 's|XBPS_DISTDIR=$(xdistdir)|XBPS_DISTDIR="${XBPS_DISTDIR:-$(xdistdir)}"|' "$(command -v xgensum)" \
+		| XBPS_DISTDIR="$vup_dir" bash -s -- "$@"
+}
+
 apply_sequences() {
   local f="$HOME/.cache/iris/sequences" m
   [ -t 1 ] || return
