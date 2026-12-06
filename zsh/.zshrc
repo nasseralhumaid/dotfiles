@@ -1,5 +1,7 @@
 # Created by newuser for 5.9.2
-
+export CPLUS_INCLUDE_PATH="$HOME/.local/opt/include${CPLUS_INCLUDE_PATH:+:$CPLUS_INCLUDE_PATH}"
+export LIBRARY_PATH="$HOME/.local/opt/lib64${LIBRARY_PATH:+:$LIBRARY_PATH}"
+export LD_LIBRARY_PATH="$HOME/.local/opt/lib64${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 
 # Created by `pipx` on 2026-09-23 20:04:45

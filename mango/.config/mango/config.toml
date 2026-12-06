@@ -1,9 +1,11 @@
 [global]
 exec_once=~/.config/mango/autostart.sh
+env = DISPLAY,:0
 # More option see https://github.com/DreamMaoMao/mango/wiki/
-# Window effect
+#l Window effect
+xwayland_persistence = 1
 blur = 5
-blur_layer = 0
+blur_layer = 5
 blur_optimized = 1
 blur_params_num_passes = 2
 blur_params_radius = 5
@@ -197,7 +199,7 @@ y = 1080
 
 # menu and terminal
 "SUPER+space" = "spawn,/home/nasser/.config/rofi/launchers/type-4/launcher.sh"
-"SUPER+Return" = "spawn,footclient"
+"SUPER+Return" = "spawn,kitty -1"
 
 # exit
 "SUPER+m" = "quit"
@@ -300,7 +302,6 @@ y = 1080
 # Mouse Button Bindings
 # btn_left and btn_right can't bind none mod key
 "SUPER+btn_left" = "moveresize,curmove"
-"btn_middle" = "togglemaximizescreen,0"
 "SUPER+btn_right" = "moveresize,curresize"
 
 [axisbind.default]
