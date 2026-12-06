@@ -31,18 +31,20 @@ symbol = " "
 [c]
 disabled = false
 style = 'blue'
+detect_extensions = ['c']
 format = 'via [$symbol]($style)'
-symbol = ''
+symbol = ' '
 
 [python]
 disabled = false
 style = 'yellow'
-format = 'via $[symbol]($style)'
-symbol = " "
+format = 'via [$symbol]($style)'
+symbol = "  "
 
 [docker_context]
 disabled = false
 only_with_files = true
-style = 'blue bold'
-format = 'via $[symbol]($style)'
-symbol = ' '
+detect_files = ['compose.yml', 'compose.yaml', 'docker-compose.yml', 'docker-compose.yaml', 'Dockerfile']
+style = 'blue'
+format = 'via [$symbol$context]($style)'
+symbol = '  '
