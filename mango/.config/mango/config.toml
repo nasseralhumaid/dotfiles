@@ -1,6 +1,5 @@
 [global]
 exec_once=~/.config/mango/autostart.sh
-env = DISPLAY,:0
 # More option see https://github.com/DreamMaoMao/mango/wiki/
 #l Window effect
 xwayland_persistence = 1
@@ -163,7 +162,7 @@ global_color = 0xb153a7ff
 overlay_color = 0x14a57cff
 
 [[rule.monitor_rule]]
-name = "eDP-1"
+name = "^eDP-1$"
 width = 1920
 height = 1080
 vrr = 1
@@ -174,7 +173,7 @@ x = 0
 y = 0
 
 [[rule.monitor_rule]]
-name = "DP-1"
+name = "^DP-1$"
 width = 1920
 height = 1080
 refresh = 60
@@ -222,13 +221,12 @@ y = 1080
 "SUPER+g" = "toggleglobal,"
 "ALT+Tab" = "togglejump,"
 "SUPER+t" = "togglefloating,"
-"ALT+a" = "togglemaximizescreen,"
-"ALT+f" = "togglefullscreen,"
+# "ALT+a" = "togglemaximizescreen,"
+"SUPER+f" = "togglefullscreen,"
 "SUPER+SHIFT+f" = "togglefakefullscreen,"
 "SUPER+i" = "minimized,"
 "SUPER+o" = "toggleoverlay,"
 "SUPER+SHIFT+I" = "restore_minimized"
-"ALT+z" = "toggle_scratchpad"
 
 # scroller layout
 "ALT+e" = "set_proportion,1.0"
@@ -246,11 +244,11 @@ y = 1080
 
 # tag switch
 "SUPER+Left" = "viewtoleft,0"
-"CTRL+Left" = "viewtoleft_have_client,0"
 "SUPER+Right" = "viewtoright,0"
-"CTRL+Right" = "viewtoright_have_client,0"
-"CTRL+SUPER+Left" = "tagtoleft,0"
-"CTRL+SUPER+Right" = "tagtoright,0"
+# "CTRL+Left" = "viewtoleft_have_client,0"
+# "CTRL+Right" = "viewtoright_have_client,0"
+# "CTRL+SUPER+Left" = "tagtoleft,0"
+# "CTRL+SUPER+Right" = "tagtoright,0"
 "SUPER+1" = "view,1,0"
 "SUPER+2" = "view,2,0"
 "SUPER+3" = "view,3,0"
@@ -275,15 +273,15 @@ y = 1080
 "SUPER+SHIFT+9" = "tag,9,0"
 
 # monitor switch
-"alt+shift+Left" = "focusmon,left"
-"alt+shift+Right" = "focusmon,right"
+"SUPER+SHIFT+ALT+j" = "focusmon,down"
+"SUPER+SHIFT+ALT+k" = "focusmon,up"
 #"SUPER+Alt+Left" = "tagmon,left"
 #"SUPER+Alt+Right" = "tagmon,right"
 
 # gaps
-"ALT+SHIFT+X" = "incgaps,1"
-"ALT+SHIFT+Z" = "incgaps,-1"
-"ALT+SHIFT+R" = "togglegaps"
+# "ALT+SHIFT+X" = "incgaps,1"
+# "ALT+SHIFT+Z" = "incgaps,-1"
+# "ALT+SHIFT+R" = "togglegaps"
 
 # movewin
 #"SUPER+SHIFT+k" = "movewin,+0,-50"
