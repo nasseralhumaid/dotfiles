@@ -63,20 +63,9 @@
         "on-click": "pavucontrol"
     },
     "network": {
-        "interface": "wlp62s0",
         "format": "{ifname}",
         "justify": "center",
         "format-wifi": "\n{signalStrength}%",
-        "format-disconnected": "", //An empty format will hide the module.
-        "tooltip-format": "{ifname}",
-        "tooltip-format-wifi": "{essid} ({signalStrength}%)  ",
-    },
-
-
-    "network": {
-        "interface": "enp63s0",
-        "format": "{ifname}",
-        "justify": "center",
         "format-ethernet": "󰈀",
         "format-disconnected": "", //An empty format will hide the module.
         "tooltip-format": "{ifname}",
