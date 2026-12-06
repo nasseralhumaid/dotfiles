@@ -38,7 +38,7 @@ symbol = ''
 disabled = false
 style = 'yellow'
 format = 'via $[symbol]($style)'
-symbol = ""
+symbol = " "
 
 [docker_context]
 disabled = false
