@@ -1,5 +1,6 @@
 format = """
 $directory\
+$hostname\
 $git_branch\
 $c\
 $cpp\
@@ -15,6 +16,11 @@ error_symbol = '[󰁕](bold red)'
 
 [fill]
 symbol = ' - '
+
+[hostname]
+ssh_only = true
+ssh_symbol = " "
+format = '[$ssh_symbol$hostname]($style)'
 
 [cpp]
 disabled = false
