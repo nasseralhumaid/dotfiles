@@ -1,3 +1,4 @@
 romkatv/zsh-defer
+mattmc3/starship-ftl post:"ftl-prompt starship"
 zsh-users/zsh-autosuggestions kind:defer
 zsh-users/zsh-syntax-highlighting kind:defer

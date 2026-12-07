@@ -8,7 +8,9 @@ export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 export PATH="$PATH:/home/nasser/.local/bin"
 export PATH="$PATH:/home/nasser/.cargo/bin"
 
-#cat ~/.cache/iris/sequences
+source ~/.antidote/antidote.zsh
+antidote load
+ftl-prompt starship  # show your starship prompt instantly
 
 vupgensum() {
 	local vup_dir="/home/nasser/vup/vup"
@@ -76,8 +78,6 @@ export PATH="$PATH:/home/nasser/.lmstudio/bin"
 
 zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}' 'r:|[._-]=* r:|=*' 'l:|=* r:|=*' # enable non case sensitive autocomplete and make it smarter overall.
 
-source ~/.antidote/antidote.zsh
-antidote load
 
 autoload -Uz compinit
 compinit -C

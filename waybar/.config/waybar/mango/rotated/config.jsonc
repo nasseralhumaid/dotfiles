@@ -1,0 +1,142 @@
+{
+    "position": "left",
+    "margin-top": 5,
+    "width": 72,
+
+
+    "modules-left": [
+        "custom/notification",
+        "mango/workspaces",
+        "pulseaudio/slider#out"
+    ],
+    "modules-center": [
+        "clock",
+        "tray",
+        "mpris"
+    ],
+    "modules-right": [
+        "pulseaudio",
+        "network",
+        "battery",
+    ],
+    "mpris": {
+        "format": "{player_icon} {dynamic}",
+        "format-paused": "{player_icon} <i>{dynamic}</i>",
+        "max-length": 10,
+        "rotate": 90,
+        "player-icons": {
+            "default": "󰎈"
+        },
+        "status-icons": {
+            "paused": ""
+        }
+    },
+    "clock": {
+        "format": " {:%H:%M}",
+        "format-alt": "{:%A, %B %d, %Y (%R)} 󰃰 ",
+        "rotate": 90,
+        "justify": "center",
+        "on-click-right": "calcure"
+    },
+    "mango/workspaces": {
+        "rotate": 90,
+        "format": "{name}",
+        "icon": true,
+        "icon-size": 20
+    },
+    "tray": {
+        "icon-size": 21,
+        "rotate": 90,
+        "spacing": 10,
+        "icons": {
+            "blueman": "bluetooth",
+        }
+    },
+    "pulseaudio": {
+        "format": "{icon}{volume}%",
+        "rotate": 90,
+        "format-bluetooth": "{volume}% {icon}",
+        "format-muted": "",
+        "justify": "center",
+        "format-icons": {
+            "alsa_output.pci-0000_00_1f.3.analog-stereo": "",
+            "alsa_output.pci-0000_00_1f.3.analog-stereo-muted": "",
+            "headphone": "",
+            "hands-free": "󰂑",
+            "headset": "󰂑",
+            "phone": "",
+            "phone-muted": "",
+            "portable": "",
+            "car": "",
+            "default": [
+                "",
+                ""
+            ],
+            "justify": "center",
+
+        },
+        "scroll-step": 1,
+        "on-click": "pavucontrol"
+    },
+    "network": {
+        "format": "{ifname}",
+        "rotate": 90,
+        "justify": "center",
+        "format-wifi": " {signalStrength}%",
+        "format-ethernet": "󰈀",
+        "format-disconnected": "", //An empty format will hide the module.
+        "tooltip-format": "{ifname}",
+        "tooltip-format-wifi": "{essid} ({signalStrength}%)  ",
+    },
+
+    "battery": {
+        "interval": 60,
+        "rotate": 90,
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "events": {
+            "on-discharging-warning": "notify-send -u normal 'Low Battery'",
+            "on-discharging-critical": "notify-send -u critical 'Very Low Battery'",
+            "on-charging-100": "notify-send -u normal 'Battery Full!'",
+            "on-discharging": "notify-send -u normal 'Power Switch' Discharging",
+            "on-charging": "notify-send -u normal 'Power Switch' Charging'"
+        },
+        "format": "{icon}{capacity}%",
+        "format-icons": {
+            "default": [" ", " ", " ", " ", " "],
+            "charging": ["󱐋 ", "󱐋 ", "󱐋 ", "󱐋 ", "󱐋 "],
+        },
+        "justify": "center"
+    },
+
+    "custom/notification": {
+        "tooltip": true,
+        "rotate": 90,
+        "format": "<span size='16pt'>{icon}</span>",
+        "format-icons": {
+        "notification": "󱈸",
+        "none": "",
+        "dnd-notification": "󰂠",
+        "dnd-none": "󰪓",
+        "inhibited-notification": "󰂛",
+        "inhibited-none": "󰪑",
+        "dnd-inhibited-notification": "󰂛",
+        "dnd-inhibited-none": "󰪑"
+        },
+        "return-type": "json",
+        "exec-if": "which swaync-client",
+        "exec": "swaync-client -swb",
+        "on-click": "swaync-client -t -sw",
+        "on-click-right": "swaync-client -d -sw",
+        "escape": true
+    },
+    "pulseaudio/slider#out": {
+        "min": 0,
+        "max": 100,
+        "orientation": "vertical",
+        "zero-on-mute": false,
+        "unmute-on-volume-change": false
+    },
+}

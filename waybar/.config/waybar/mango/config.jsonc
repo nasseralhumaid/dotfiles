@@ -11,13 +11,26 @@
     ],
     "modules-center": [
         "clock",
-        "tray"
+        "tray",
+        "mpris"
     ],
     "modules-right": [
         "pulseaudio",
         "network",
         "battery",
     ],
+    "mpris": {
+        "format": "{player_icon} {dynamic}",
+        "format-paused": "{player_icon} <i>{dynamic}</i>",
+        "max-length": 10,
+        "ellipsis": "",
+        "player-icons": {
+            "default": "󰎈"
+        },
+        "status-icons": {
+            "paused": ""
+        }
+    },
     "clock": {
         "format": "\n{:%H:%M}",
         "format-alt": "{:%A, %B %d, %Y (%R)} 󰃰 ",
