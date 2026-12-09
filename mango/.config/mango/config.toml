@@ -194,6 +194,10 @@ y = 1080
 "XF86MonBrightnessUp" = "spawn,brightnessctl s +5%"
 "XF86MonBrightnessDown" = "spawn,brightnessctl s 5%-"
 
+"XF86AudioPlay" = "spawn, playerctl play-pause"
+"XF86AudioNext" = "spawn, playerctl next"
+"XF86AudioPrev" = "spawn, playerctl previous"
+
 "SUPER+r" = "reload_config"
 
 # menu and terminal
