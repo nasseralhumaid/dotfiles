@@ -16,3 +16,4 @@ foot --server >/dev/null 2>&1 &
 kitty --single-instance --start-as=hidden >/dev/null 2>&1 &
 netbird-ui >/dev/null 2>&1 &
 GSR_CUDA=1 gsr-ui >/dev/null 2>&1 &
+/home/nasser/wlr-screen-corners/target/release/wlr-screen-corners 2>&1 &
