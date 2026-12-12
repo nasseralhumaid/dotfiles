@@ -198,6 +198,8 @@ y = 1080
 "XF86AudioNext" = "spawn, playerctl next"
 "XF86AudioPrev" = "spawn, playerctl previous"
 
+"SUPER+SHIFT+s" = 'spawn, sh -c "grim -g \"$(slurp -d)\" - | wl-copy"'
+
 "SUPER+r" = "reload_config"
 
 # menu and terminal
@@ -370,5 +372,7 @@ animation_type_open = "zoom"
 layer_name = "rofi"
 
 [[rule.layer_rule]]
-animation_type_close = "zoom"
-layer_name = "rofi"
+animation_type_open = "zoom"
+layer_name = "selection"
+no_blur = 1
+no_animation = 1
